@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Manish Basnet | Computer Engineering Portfolio</title>
+
+<meta name="description" content="Manish Basnet – Computer Engineering student specializing in cybersecurity and software development.">
+<meta name="keywords" content="Manish Basnet, Computer Engineering, Cybersecurity, Portfolio">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+:root {
+  --primary: #2563eb;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ===== HERO ===== */
+header {
+  background: linear-gradient(135deg, #eef2ff, #f0fdf4);
+  padding: 5rem 1.5rem 3rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero {
+  max-width: 1100px;
+  margin: auto;
+  animation: fadeUp 0.8s ease-out;
+}
+
+.hero h1 {
+  font-size: clamp(2.6rem, 5vw, 3.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.hero span {
+  color: var(--primary);
+}
+
+.hero p {
+  max-width: 720px;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.actions {
+  margin-top: 1.8rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.7rem 1.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn.outline {
+  background: #fff;
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== MAIN ===== */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  gap: 2.5rem;
+}
+
+/* ===== CARD ===== */
+section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ===== SKILLS ===== */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skill {
+  background: #f1f5f9;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+/* ===== PROJECT ===== */
+.project h3 {
+  margin-bottom: 0.4rem;
+}
+
+.project p {
+  color: var(--muted);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+/* ===== MICRO-ANIMATIONS ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <h1>Hello, I’m <span>Manish Basnet</span></h1>
+    <p>
+      Computer Engineering student with a strong focus on cybersecurity,
+      backend systems, and building secure, scalable software solutions.
+    </p>
+
+    <div class="actions">
+      <a class="btn primary" href="https://www.linkedin.com/in/manish-basnet-554178283/" target="_blank">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+      <a class="btn outline" href="https://github.com/ManishBasnet40" target="_blank">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+      <a class="btn outline" href="Manish_Basnet_Resume.pdf" download>
+        <i class="fa-solid fa-file-arrow-down"></i> Resume
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a motivated computer engineering student passionate about cybersecurity,
+    software development, and system design. I enjoy solving real-world problems
+    through clean code, logical thinking, and continuous learning.
+  </p>
+</section>
+
+<section class="grid">
+  <div class="project">
+    <h3>Diet Recommendation System</h3>
+    <p>Web application providing personalized diet plans based on user health data.</p>
+  </div>
+
+  <div class="project">
+    <h3>Library Management System</h3>
+    <p>System for managing books, users, and transaction records efficiently.</p>
+  </div>
+
+  <div class="project">
+    <h3>Blockchain Fundraiser</h3>
+    <p>Decentralized fundraising platform ensuring transparency and security.</p>
+  </div>
+</section>
+
+<section class="grid">
+  <div>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Python</span>
+      <span class="skill">C / C++</span>
+      <span class="skill">Cybersecurity Fundamentals</span>
+      <span class="skill">Git & GitHub</span>
+      <span class="skill">Databases</span>
+    </div>
+  </div>
+
+  <div>
+    <h2>Education</h2>
+    <p>
+      <strong>Bachelor in Computer Engineering</strong><br>
+      Advance College of Engineering and Management<br>
+      2022 – Present
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Manish Basnet • ATS-friendly • Modern Portfolio
+</footer>
+
+</body>
+</html>
